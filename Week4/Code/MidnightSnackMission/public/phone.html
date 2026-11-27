@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- DM3014 Interactive Devices · Week 4 · Midnight Snack Mission (phone remote) · Cabrini Lydia Lourdu Leo -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Midnight Snack Mission — remote</title>
+  <style>
+    html, body { margin: 0; overflow: hidden; background: #0a1020; touch-action: none; }
+    #permission-btn {
+      position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      padding: 16px 24px; font-size: 16px; border-radius: 8px; border: none;
+      background: #f05a3c; color: white; z-index: 10;
+    }
+  </style>
+</head>
+<body>
+  <button id="permission-btn">tap to start remote</button>
+  <script src="/lib/p5.min.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="phone.js"></script>
+</body>
+</html>

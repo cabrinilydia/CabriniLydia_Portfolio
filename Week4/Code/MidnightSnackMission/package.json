@@ -1,0 +1,13 @@
+{
+  "name": "midnight-snack-mission",
+  "version": "1.0.0",
+  "description": "Phone browser as remote controller, laptop browser as the Midnight Snack Mission play environment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
